@@ -1,0 +1,257 @@
+* {
+   margin: 0; 
+   padding: 0;
+   box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    min-height: 100vh;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: #1a0e14;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', 'Times New Roman', Times, serif, sans-serif;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: linear-gradient( 135deg, #8f0404, #00000000 );
+    height: 450px;
+    width: 400px;
+    border-radius: 15px;
+}
+
+h1 {
+    color: #000000;
+    margin: 20px 0;
+}
+
+.busca {
+
+    padding-top: 35px;
+    display: flex;
+    width: 300px;
+}
+.busca #searchInput {
+    flex: 1;
+    padding: 15px;
+    outline: none;
+    font-size: 15px;
+    border-radius: 50px;
+    border: 0;
+    margin-right: 10px;
+}
+
+.busca img{
+    width: 15px;
+}
+.busca button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 0;
+    background-color: #2e0606;
+    border-radius: 50%;
+    width: 45px;
+    cursor: pointer;
+}
+
+.busca button:hover {
+    background-color: #970c0c;
+}
+
+.resultado {
+    width: 300px;
+    display: flex;
+    margin-top: 20px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.titulo {
+    width: 100%;
+    color: #000000;
+    font-size: 35px;
+    font-weight: bold;
+    text-align: center;
+    padding: 20px;
+}
+
+.informacoes {
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.informacoes img{
+
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+}
+
+.temperatura{
+    margin: 10px;
+    color: #ff0138;
+    font-size: 35px;
+    font-weight: bold;
+}
+
+.Info {
+justify-content: space-between;
+display: flex;
+width: 100%;
+}
+
+.info.temp {
+    flex: 1;
+    text-align: center;
+}
+
+.info.vento {
+    flex: 1;
+    text-align: center;
+}
+
+.ventoTitulo {
+    color: #000000;
+    font-size: 20px;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.tempInfo,
+.ventoInfo {
+    margin: 15px;
+    color: #ff0000;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.tempInfo{
+    text-transform: capitalize;
+}
+
+.tempInfo sup {
+    font-size: 15px;
+    font-weight: normal;
+}
+   
+.ventoInfo span {
+    
+    font-size: 15px;
+    font-weight: normal;
+}
+
+.ventoArea {
+    width: 50px;
+    height: 50px;
+    border: 1px solid #FFF;
+    border-radius: 50%;
+    margin: auto;
+    margin-top: 20px;
+    padding-left: 25px;
+    padding-top: 25px;
+}
+    
+.ventoPonto {
+    width: 15px;
+    height: 1px;
+    background-color: #FFF;
+    transform-origin: left;
+}
+ 
+.aviso {
+    margin-top: 100px;
+    color: #3f050500;
+    padding-top: 20px;
+}
+
+footer {
+    font-weight: bold;
+    margin-top: 20px;
+    color: #FFF;
+    font-size: 13px;
+}
+.ventoInfo {
+    margin-right: 25px;
+}.ventoTitulo {
+    margin-left: 20px;  
+}
+.tempInfo {
+    font-size: 20px;    
+    margin-left: 20px;   
+}.tempTitulo {
+    font-size: 20px;   
+    margin-left: 20px; 
+    font-weight: bold; 
+}
+.container {
+    box-shadow: 0 0 20px #ff0033aa;
+}
+.resultado {
+    animation: fade 0.5s ease;
+}
+
+@keyframes fade {
+    from { opacity: 0; transform: translateY(10px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+.informacoes img {
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%   { transform: translateY(0); }
+    50%  { transform: translateY(-8px); }
+    100% { transform: translateY(0); }
+}
+.busca button {
+    transition: 0.2s;
+}
+
+.busca button:hover {
+    transform: scale(1.1);
+}
+body {
+    background: linear-gradient(120deg, #1a0e14, #30061a, #1a0e14);
+    background-size: 200% 200%;
+    animation: bgmove 10s ease infinite;
+}
+
+@keyframes bgmove {
+    0% { background-position: 0 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0 50%; }
+}
+.ventoPonto {
+    animation: girar 2s linear infinite;
+}
+
+@keyframes girar {
+    from { transform: rotate(0deg); }
+    to   { transform: rotate(360deg); }
+}
+.container {
+    backdrop-filter: blur(10px);
+    background: rgba(0,0,0,0.4);
+}body {
+    background: url("./img/stars.jpg") no-repeat center center fixed;
+    background-size: cover;
+}
+footer a {
+    color: #ff0000ad;
+}footer a {
+    font-size: 24px; 
+    color: #ff0000c5;  
+}
+
+
+
+
